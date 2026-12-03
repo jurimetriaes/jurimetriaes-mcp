@@ -1,0 +1,44 @@
+{
+  "name": "jurimetriaes",
+  "displayName": "JurimetriaES",
+  "version": "1.0.0",
+  "description": "Jurisprudência criminal do TJES: busca de precedentes, leitura de acórdãos, conferência de citações, leis e súmulas e perfis de desembargadores. Somente leitura, em português.",
+  "author": {
+    "name": "JURIMETRIA ES LTDA",
+    "email": "suporte@jurimetriabr.com",
+    "url": "https://jurimetriaes.com"
+  },
+  "homepage": "https://jurimetriaes.com/mcp-agentes",
+  "repository": "https://github.com/RobertWerly/jurimetriaes-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "jurisprudencia", "tjes", "jurimetria"],
+  "mcpServers": {
+    "jurimetriaes": {
+      "type": "http",
+      "url": "https://jurimetriaes.com/mcp"
+    }
+  },
+  "skills": ["./skills/"]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
