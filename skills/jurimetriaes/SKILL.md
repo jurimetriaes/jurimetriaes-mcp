@@ -35,31 +35,3 @@ O servidor está em `https://jurimetriaes.com/mcp`. O acesso pede conta no Jurim
 Os acórdãos são públicos e podem citar dados pessoais de partes. Não repetir dado pessoal além do necessário para responder ao pedido.
 
 Documentação: https://jurimetriaes.com/mcp-agentes
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
