@@ -1,0 +1,46 @@
+{
+  "name": "jurimetriaes",
+  "owner": {
+    "name": "JURIMETRIA ES LTDA",
+    "email": "suporte@jurimetriabr.com",
+    "url": "https://jurimetriaes.com"
+  },
+  "metadata": {
+    "description": "Plugin e servidor MCP do JurimetriaES para jurisprudência criminal do TJES.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "jurimetriaes",
+      "source": "./",
+      "description": "Jurisprudência criminal do TJES: precedentes, acórdãos, citações, leis e súmulas e perfis de desembargadores. Somente leitura, em português.",
+      "version": "1.0.0",
+      "homepage": "https://jurimetriaes.com/mcp-agentes",
+      "category": "legal",
+      "tags": ["mcp", "jurisprudencia", "tjes"]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
