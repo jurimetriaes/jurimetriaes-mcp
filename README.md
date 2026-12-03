@@ -18,7 +18,7 @@ O manifesto `gemini-extension.json` está na raiz. Com o repositório público e
 Instalação direta:
 
 ```
-gemini extensions install https://github.com/RobertWerly/jurimetriaes-mcp
+gemini extensions install https://github.com/jurimetriaes/jurimetriaes-mcp
 ```
 
 ## Claude Code
@@ -26,7 +26,7 @@ gemini extensions install https://github.com/RobertWerly/jurimetriaes-mcp
 O plugin declara o servidor MCP em `.claude-plugin/plugin.json`. Para carregar a partir deste repositório:
 
 ```
-claude plugin marketplace add RobertWerly/jurimetriaes-mcp
+claude plugin marketplace add jurimetriaes/jurimetriaes-mcp
 claude plugin install jurimetriaes@jurimetriaes
 ```
 
