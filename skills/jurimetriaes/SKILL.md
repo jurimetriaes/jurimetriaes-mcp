@@ -13,7 +13,11 @@ achou, dizer que não achou; nunca completar de memória.
 
 ## Qual matéria
 
-- Criminal é o padrão.
+- Ao anotar o pedido, anotar também a área do direito: penal ou cível. Essa área decide o acervo e as ferramentas de
+  todas as chamadas da pesquisa.
+- Se a pergunta não deixar claro, deduzir pelo assunto (crime, pena, prisão: penal; contrato, consumo, indenização,
+  família: cível) e dizer na resposta qual área foi assumida; na dúvida real, perguntar antes de pesquisar.
+- Penal é o padrão das ferramentas.
 - Matéria cível (consumo, contratos, bancário, família, posse, saúde, responsabilidade civil, fazenda pública e as
   demais áreas): passar `ramo="civel"` nas ferramentas que aceitam o campo.
 - No cível, a classe é o código da classe cível e a área é opcional; a lista das duas sai de `opcoes`.
