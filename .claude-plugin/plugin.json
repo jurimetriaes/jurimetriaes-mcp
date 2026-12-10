@@ -1,7 +1,7 @@
 {
   "name": "jurimetriaes",
   "displayName": "JurimetriaES",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Pesquise jurisprudência, confira citações e veja como cada julgador decide.",
   "author": {
     "name": "JURIMETRIA ES LTDA",
@@ -10,7 +10,12 @@
   "homepage": "https://jurimetriaes.com",
   "repository": "https://github.com/jurimetriaes/jurimetriaes-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "jurisprudencia", "jurimetria", "advocacia"],
+  "keywords": [
+    "mcp",
+    "jurisprudencia",
+    "jurimetria",
+    "advocacia"
+  ],
   "icon": "./assets/jues-logo-plate-512.png",
   "privacyPolicyUrl": "https://jurimetriaes.com/privacidade",
   "termsOfServiceUrl": "https://jurimetriaes.com/termos",
@@ -21,6 +26,5 @@
       "type": "http",
       "url": "https://jurimetriaes.com/mcp"
     }
-  },
-  "skills": ["./skills/"]
+  }
 }

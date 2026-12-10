@@ -1,8 +1,16 @@
 # JurimetriaES
 
-Plugin que leva ao Claude a jurisprudência do Tribunal de Justiça do Espírito Santo, criminal e cível: busca de
-precedentes, leitura de acórdãos, conferência de citações de processos, leis, súmulas e temas, e o perfil de como cada
-desembargador e cada câmara decidem.
+Plugin que leva ao Claude a jurisprudência do acervo do JurimetriaES, penal e cível: busca de precedentes, leitura de
+acórdãos, conferência de citações de processos, leis, súmulas e temas, e o perfil de como cada desembargador e cada
+câmara decidem.
+
+## Exemplos de pedido
+
+- «Preciso de HC por excesso de prazo na prisão preventiva: o réu está preso há mais de um ano sem audiência. Como as
+  câmaras decidem?»
+- «O banco negativou meu cliente por uma dívida que ele já tinha pago. Há precedentes na apelação reconhecendo dano
+  moral?»
+- «Como o desembargador Robson Luiz Albanez decide as apelações cíveis da área bancária, comparado com a câmara dele?»
 
 ## O que o plugin contém
 
