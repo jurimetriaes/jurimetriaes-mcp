@@ -1,21 +1,21 @@
 {
   "name": "jurimetriaes",
   "displayName": "JurimetriaES",
-  "version": "1.0.0",
-  "description": "Leva a jurisprudência criminal do TJES ao Claude: busca de precedentes, leitura de acórdãos, conferência de citações, leis e súmulas e perfis de desembargadores.",
+  "version": "1.0.1",
+  "description": "Pesquise jurisprudência, confira citações e veja como cada julgador decide.",
   "author": {
     "name": "JURIMETRIA ES LTDA",
-    "email": "suporte@jurimetriabr.com",
     "url": "https://jurimetriaes.com"
   },
   "homepage": "https://jurimetriaes.com",
   "repository": "https://github.com/jurimetriaes/jurimetriaes-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "jurisprudencia", "tjes", "jurimetria"],
+  "keywords": ["mcp", "jurisprudencia", "jurimetria", "advocacia"],
+  "icon": "./assets/jues-logo-plate-512.png",
   "privacyPolicyUrl": "https://jurimetriaes.com/privacidade",
   "termsOfServiceUrl": "https://jurimetriaes.com/termos",
-  "supportUrl": "mailto:suporte@jurimetriabr.com",
-  "documentationUrl": "https://jurimetriaes.com/mcp-agentes",
+  "supportUrl": "https://jurimetriaes.com/mcp-detalhes#ajuda-tit",
+  "documentationUrl": "https://jurimetriaes.com/mcp-detalhes",
   "mcpServers": {
     "jurimetriaes": {
       "type": "http",

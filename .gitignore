@@ -1,13 +1,3 @@
-# Este repositório só contém manifestos e instruções. Nada de segredo entra aqui.
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.hex
-*secret*
-*token*
-mcp-registry-auth
-.DS_Store
 node_modules/
-.claude/settings.local.json
+*.log
+.DS_Store

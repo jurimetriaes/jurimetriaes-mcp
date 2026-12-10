@@ -1,37 +1,54 @@
 ---
 name: jurimetriaes
-description: Consulta jurisprudência criminal do TJES, confere citações e mostra o perfil de relatores, usando as ferramentas do JurimetriaES.
+description: Pesquisa jurisprudência criminal e cível, confere citações de processos, leis, súmulas e temas, e mostra como cada desembargador e cada câmara decidem, com as ferramentas do JurimetriaES. Usar quando o pedido envolver precedentes, conferência de citação, taxa de resultado ou perfil de julgador.
 ---
 
 # JurimetriaES
 
-Usar as ferramentas MCP do JurimetriaES para consulta à jurisprudência criminal do Tribunal de Justiça do Espírito Santo. Não inventar acórdão, súmula, tema ou artigo. Tudo que for citado precisa ter sido conferido por uma ferramenta.
+As ferramentas do JurimetriaES consultam um acervo de acórdãos do Tribunal de Justiça do Espírito Santo, em duas
+matérias: criminal e cível. Todas só leem. O que cada ferramenta libera depende do plano da conta.
 
-O servidor está em `https://jurimetriaes.com/mcp`. O acesso pede conta no JurimetriaES; o que cada ferramenta libera depende do plano. Todas só leem.
+Regra de ouro: nenhum acórdão, súmula, tema ou artigo é citado sem ter passado por uma ferramenta. Se a ferramenta não
+achou, dizer que não achou; nunca completar de memória.
+
+## Qual matéria
+
+- Criminal é o padrão.
+- Matéria cível (consumo, contratos, bancário, família, posse, saúde, responsabilidade civil, fazenda pública e as
+  demais áreas): passar `ramo="civel"` nas ferramentas que aceitam o campo.
+- No cível, a classe é o código da classe cível e a área é opcional; a lista das duas sai de `opcoes`.
+- `buscar_por_quantidade` e `parecidos` são só do criminal.
 
 ## Ferramentas
 
-- `conferir_acordao`: confere pelo número se o acórdão existe e traz classe, órgão, relator, data, resultado e o link.
-- `buscar_normas`: busca leis e súmulas ou temas do STF e do STJ pelo assunto.
-- `ler_norma`: texto vigente de artigo, súmula ou tema, com revogação ou cancelamento.
-- `verificar_citacoes`: confere de uma vez as citações de um texto.
-- `opcoes`: valores dos filtros da busca de jurisprudência numa classe.
-- `buscar_jurisprudencia`: precedentes do TJES criminal, em cartões, com quem ganhou e o trecho que responde.
-- `ler_acordao`: lê até alguns processos (resumo, ementa, inteiro teor ou frases do voto sobre o pedido).
-- `parecidos`: acórdãos parecidos com um processo.
+- `conferir_acordao`: confere pelo número se o acórdão existe (criminal ou cível) e traz classe, órgão, relator, data e
+  resultado. Fora do acervo, consulta o próprio tribunal.
+- `verificar_citacoes`: confere de uma vez as citações de um texto (processos, súmulas, temas e artigos de lei).
+- `buscar_normas` e `ler_norma`: leis, súmulas e temas do STF e do STJ, com o texto vigente e o que foi revogado ou
+  cancelado.
+- `opcoes`: os valores dos filtros (classes, áreas, câmaras, relatores, assuntos).
+- `buscar_jurisprudencia`: precedentes em cartões, com quem ganhou e o trecho que responde ao pedido.
+- `ler_acordao`: lê processos pelo número (resumo, ementa, inteiro teor ou só o trecho sobre o pedido).
+- `parecidos`: acórdãos criminais parecidos com um processo.
+- `buscar_por_quantidade`: acórdãos criminais pelo peso da droga apreendida.
 - `perfil_desembargador`: como um relator decide numa classe, comparado com a câmara.
-- `contar`: números do acervo num recorte.
+- `contar`: taxa de resultado num recorte (classe, área, assunto, relator, câmara, período); no cível, também por
+  assunto ou por comarca.
 - `meu_plano`: plano da conta, limites e uso recente.
 
 ## Ordem de trabalho
 
-1. Se o pedido trouxer número de processo, começar por `conferir_acordao`.
-2. Se trouxer citações de lei, súmula ou tema, usar `verificar_citacoes` ou `ler_norma`.
-3. Para pesquisa por tema, usar `opcoes` quando ajudar a filtrar, depois `buscar_jurisprudencia`.
-4. Só ler o inteiro teor quando o cartão ou a ementa não bastar.
-5. Para tese de um relator, usar `perfil_desembargador` com a classe certa.
-6. Se uma ferramenta recusar por plano ou limite, informar o que `meu_plano` mostrar, sem inventar solução.
+1. Número de processo no pedido: começar por `conferir_acordao`.
+2. Texto com citações: `verificar_citacoes` com o texto inteiro.
+3. Pesquisa por tema: `buscar_jurisprudencia` com a classe, o pedido e os sinônimos como a ementa diria; filtro de
+   relator, câmara ou assunto só quando o pedido trouxer.
+4. Ler o acórdão só quando o cartão não bastar, e de preferência só o trecho sobre o pedido.
+5. Taxa de resultado ou tendência de um julgador: `contar` ou `perfil_desembargador`, com a classe certa; dizer o
+   tamanho da amostra junto da taxa.
+6. Recusa por plano ou limite: dizer o que `meu_plano` mostrar, sem inventar saída.
 
-Os acórdãos são públicos e podem citar dados pessoais de partes. Não repetir dado pessoal além do necessário para responder ao pedido.
+## Cuidados
 
-Documentação: https://jurimetriaes.com/mcp-agentes
+- Afirmar só o que foi lido; o que não foi lido fica como não conferido.
+- Os acórdãos são públicos e podem citar dados pessoais de partes: não repetir dado pessoal além do necessário.
+- A resposta é material de apoio; a peça e a estratégia continuam do advogado responsável.
